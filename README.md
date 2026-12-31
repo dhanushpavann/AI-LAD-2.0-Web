@@ -1,5 +1,8 @@
 [![AI LAD 2.0 | Log anomaly detection and incident investigation by Dhanush Pavan](diagrams/cover.svg)](https://ai-lad-production.up.railway.app/)
 
+> [!IMPORTANT]
+> **This is the public demo repository for AI LAD 2.0.** Active development continues in a private repository.
+
 **[Launch AI LAD](https://ai-lad-production.up.railway.app/)** · [Explore the source](docs/source.md) · [Watch the walkthrough](demo/walkthrough.gif) · [Engineering guide](AI-LAD-Documentation.pdf) · [Benchmarks](docs/performance.md)
 
 **AI LAD 2.0** detects unusual activity in operating system, authentication and application logs. Analysts can replay an import, inspect the events behind an alert and follow related activity through an incident timeline.
