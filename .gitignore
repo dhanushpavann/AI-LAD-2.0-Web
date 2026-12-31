@@ -33,3 +33,11 @@ node_modules/
 .local/
 data/
 models/
+!/assets/models/
+/assets/models/*
+!/assets/models/README.md
+
+# Generated interface bundle and test caches
+/AI LAD 2.0.html
+.pytest_cache/
+.ruff_cache/
