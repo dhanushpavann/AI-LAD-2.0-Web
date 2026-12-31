@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="624" viewBox="0 0 1320 624" role="img" aria-label="How text, activity and rule evidence become one event decision"><title>How text, activity and rule evidence become one event decision</title>
+<defs><linearGradient id="bg" x2="1" y2=".45"><stop stop-color="#0c111d"/><stop offset="1" stop-color="#171c34"/></linearGradient>
+ <linearGradient id="bars" x2="0" y2="1"><stop stop-color="#91bafb"/><stop offset="1" stop-color="#6550c0"/></linearGradient>
+ <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#b2badb" opacity=".12"/></pattern>
+ <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="3.5" orient="auto"><path d="M0 0 7 3.5 0 7" fill="none" stroke="#9ba7c5" stroke-width="1.3"/></marker></defs>
+<rect width="1320" height="624" rx="18" fill="url(#bg)"/><rect width="1320" height="624" rx="18" fill="url(#dots)"/>
+<text x="44" y="45" font-family="Arial,Helvetica,sans-serif" font-size="17" letter-spacing="2.2" text-anchor="start" font-weight="700" fill="#a4abff">AI LAD   /   DETECTION</text>
+<text x="44" y="98" font-family="Arial,Helvetica,sans-serif" font-size="39" letter-spacing="-1.2" text-anchor="start" font-weight="700" fill="#f4f5ff">How one event becomes an alert</text>
+<text x="1275" y="46" font-family="Courier New,monospace" font-size="18" letter-spacing="1" text-anchor="end" font-weight="500" fill="#bbc5da">FIG. 02</text>
+<rect x="39" y="157" width="343" height="176" rx="14" fill="#151d30" stroke="#35435d" stroke-width="1.5"/>
+<rect x="62" y="179" width="8" height="15" rx="2" fill="#81c1ff" stroke="none" stroke-width="1.5"/>
+<text x="81" y="193" font-family="Arial,Helvetica,sans-serif" font-size="16" letter-spacing="1.4" text-anchor="start" font-weight="700" fill="#81c1ff">01   /   INPUT</text>
+<text x="62" y="236" font-family="Arial,Helvetica,sans-serif" font-size="28" letter-spacing="-0.45" text-anchor="start" font-weight="700" fill="#f4f5ff">Parse the event</text>
+<text x="62" y="273" font-family="Arial,Helvetica,sans-serif" font-size="20" letter-spacing="0" text-anchor="start" font-weight="400" fill="#bbc5da">Keep the raw message.</text>
+<text x="62" y="303" font-family="Arial,Helvetica,sans-serif" font-size="20" letter-spacing="0" text-anchor="start" font-weight="400" fill="#bbc5da">Separate time and identity.</text>
+<rect x="39" y="383" width="343" height="180" rx="14" fill="#151d30" stroke="#35435d" stroke-width="1.5"/>
+<rect x="62" y="405" width="8" height="15" rx="2" fill="#81c1ff" stroke="none" stroke-width="1.5"/>
+<text x="81" y="419" font-family="Arial,Helvetica,sans-serif" font-size="16" letter-spacing="1.4" text-anchor="start" font-weight="700" fill="#81c1ff">02   /   CONTEXT</text>
+<text x="62" y="462" font-family="Arial,Helvetica,sans-serif" font-size="28" letter-spacing="-0.45" text-anchor="start" font-weight="700" fill="#f4f5ff">Build a window</text>
+<text x="62" y="499" font-family="Arial,Helvetica,sans-serif" font-size="20" letter-spacing="0" text-anchor="start" font-weight="400" fill="#bbc5da">Retain event order and</text>
+<text x="62" y="529" font-family="Arial,Helvetica,sans-serif" font-size="20" letter-spacing="0" text-anchor="start" font-weight="400" fill="#bbc5da">nearby activity.</text>
+<path d="M210 333V380" fill="none" stroke="#9ba7c5" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="468" y="141" width="380" height="125" rx="14" fill="#151d30" stroke="#35435d" stroke-width="1.5"/>
+<text x="492" y="190" font-family="Arial,Helvetica,sans-serif" font-size="27" letter-spacing="-0.5" text-anchor="start" font-weight="700" fill="#a4abff">Text evidence</text>
+<text x="492" y="229" font-family="Arial,Helvetica,sans-serif" font-size="21" letter-spacing="0" text-anchor="start" font-weight="400" fill="#bbc5da">MiniLM, words and phrases</text>
+<path d="M382 472H425V204H465" fill="none" stroke="#9ba7c5" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M848 204H891V356H930" fill="none" stroke="#9ba7c5" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="468" y="293" width="380" height="125" rx="14" fill="#151d30" stroke="#35435d" stroke-width="1.5"/>
+<text x="492" y="342" font-family="Arial,Helvetica,sans-serif" font-size="27" letter-spacing="-0.5" text-anchor="start" font-weight="700" fill="#5fdfc3">Activity evidence</text>
+<text x="492" y="381" font-family="Arial,Helvetica,sans-serif" font-size="21" letter-spacing="0" text-anchor="start" font-weight="400" fill="#bbc5da">Extra Trees by log category</text>
+<path d="M382 472H425V356H465" fill="none" stroke="#9ba7c5" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M848 356H891V356H930" fill="none" stroke="#9ba7c5" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="468" y="445" width="380" height="125" rx="14" fill="#151d30" stroke="#35435d" stroke-width="1.5"/>
+<text x="492" y="494" font-family="Arial,Helvetica,sans-serif" font-size="27" letter-spacing="-0.5" text-anchor="start" font-weight="700" fill="#81c1ff">Rule evidence</text>
+<text x="492" y="533" font-family="Arial,Helvetica,sans-serif" font-size="21" letter-spacing="0" text-anchor="start" font-weight="400" fill="#bbc5da">Failure and recovery checks</text>
+<path d="M382 472H425V508H465" fill="none" stroke="#9ba7c5" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M848 508H891V356H930" fill="none" stroke="#9ba7c5" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="933" y="156" width="348" height="214" rx="14" fill="#151d30" stroke="#35435d" stroke-width="1.5"/>
+<rect x="956" y="178" width="8" height="15" rx="2" fill="#a4abff" stroke="none" stroke-width="1.5"/>
+<text x="975" y="192" font-family="Arial,Helvetica,sans-serif" font-size="16" letter-spacing="1.4" text-anchor="start" font-weight="700" fill="#a4abff">03   /   MODE</text>
+<text x="956" y="235" font-family="Arial,Helvetica,sans-serif" font-size="28" letter-spacing="-0.45" text-anchor="start" font-weight="700" fill="#f4f5ff">Decide once</text>
+<text x="956" y="272" font-family="Arial,Helvetica,sans-serif" font-size="20" letter-spacing="0" text-anchor="start" font-weight="400" fill="#bbc5da">Select ML, rules or hybrid.</text>
+<text x="956" y="302" font-family="Arial,Helvetica,sans-serif" font-size="20" letter-spacing="0" text-anchor="start" font-weight="400" fill="#bbc5da">Add behavioral evidence</text>
+<text x="956" y="332" font-family="Arial,Helvetica,sans-serif" font-size="20" letter-spacing="0" text-anchor="start" font-weight="400" fill="#bbc5da">when enabled.</text>
+<path d="M1106 370V406" fill="none" stroke="#9ba7c5" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="933" y="409" width="348" height="161" rx="14" fill="#151d30" stroke="#35435d" stroke-width="1.5"/>
+<rect x="956" y="431" width="8" height="15" rx="2" fill="#5fdfc3" stroke="none" stroke-width="1.5"/>
+<text x="975" y="445" font-family="Arial,Helvetica,sans-serif" font-size="16" letter-spacing="1.4" text-anchor="start" font-weight="700" fill="#5fdfc3">04   /   REVIEW</text>
+<text x="956" y="488" font-family="Arial,Helvetica,sans-serif" font-size="28" letter-spacing="-0.45" text-anchor="start" font-weight="700" fill="#f4f5ff">Group alerts</text>
+<text x="956" y="525" font-family="Arial,Helvetica,sans-serif" font-size="20" letter-spacing="0" text-anchor="start" font-weight="400" fill="#bbc5da">Link by actor and time.</text>
+<text x="956" y="555" font-family="Arial,Helvetica,sans-serif" font-size="20" letter-spacing="0" text-anchor="start" font-weight="400" fill="#bbc5da">Keep the original evidence.</text>
+</svg>

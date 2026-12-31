@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="332" viewBox="0 0 1320 332" role="img" aria-label="AI LAD 2.0 | Log anomaly detection and incident investigation"><title>AI LAD 2.0 | Log anomaly detection and incident investigation</title>
+<defs><linearGradient id="bg" x2="1" y2=".45"><stop stop-color="#0c111d"/><stop offset="1" stop-color="#171c34"/></linearGradient>
+ <linearGradient id="bars" x2="0" y2="1"><stop stop-color="#91bafb"/><stop offset="1" stop-color="#6550c0"/></linearGradient>
+ <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#b2badb" opacity=".12"/></pattern>
+ <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="3.5" orient="auto"><path d="M0 0 7 3.5 0 7" fill="none" stroke="#9ba7c5" stroke-width="1.3"/></marker></defs>
+<rect width="1320" height="332" rx="18" fill="url(#bg)"/><rect width="1320" height="332" rx="18" fill="url(#dots)"/>
+<rect x="55" y="56" width="10" height="19" rx="2" fill="#5fdfc3" stroke="none" stroke-width="1.5"/>
+<text x="78" y="72" font-family="Arial,Helvetica,sans-serif" font-size="17" letter-spacing="2" text-anchor="start" font-weight="700" fill="#bbc5da">DHANUSH PAVAN     /     SECURITY ENGINEERING</text>
+<text x="49" y="185" font-family="Arial,Helvetica,sans-serif" font-size="99" letter-spacing="-4" text-anchor="start" font-weight="700" fill="#f4f5ff">AI LAD</text>
+<text x="381" y="185" font-family="Arial,Helvetica,sans-serif" font-size="99" letter-spacing="-4" text-anchor="start" font-weight="700" fill="#a4abff">2.0</text>
+<text x="55" y="246" font-family="Arial,Helvetica,sans-serif" font-size="34" letter-spacing="-0.6" text-anchor="start" font-weight="500" fill="#f4f5ff">Log anomaly detection</text>
+<text x="55" y="289" font-family="Arial,Helvetica,sans-serif" font-size="34" letter-spacing="-0.6" text-anchor="start" font-weight="500" fill="#f4f5ff">and incident investigation</text>
+<text x="645" y="71" font-family="Arial,Helvetica,sans-serif" font-size="17" letter-spacing="1" text-anchor="start" font-weight="700" fill="#81c1ff">OPENSSH   /   EVENT VOLUME</text>
+<text x="1255" y="71" font-family="Arial,Helvetica,sans-serif" font-size="17" letter-spacing="1" text-anchor="end" font-weight="700" fill="#5fdfc3">2,000 EVENTS</text>
+<path d="M645 111H1255" fill="none" stroke="#36415e" stroke-linejoin="round" stroke-width="1" />
+<path d="M645 156H1255" fill="none" stroke="#36415e" stroke-linejoin="round" stroke-width="1" />
+<path d="M645 201H1255" fill="none" stroke="#36415e" stroke-linejoin="round" stroke-width="1" />
+<path d="M645 246H1255" fill="none" stroke="#36415e" stroke-linejoin="round" stroke-width="1" />
+<rect x="645.0" y="242" width="6.7" height="4" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="655.2" y="244" width="6.7" height="2" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="665.4" y="242" width="6.7" height="4" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="675.6" y="240" width="6.7" height="6" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="685.8" y="242" width="6.7" height="4" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="696.0" y="244" width="6.7" height="2" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="706.2" y="244" width="6.7" height="2" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="716.4" y="215" width="6.7" height="31" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="726.6" y="242" width="6.7" height="4" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="736.8" y="239" width="6.7" height="7" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="747.0" y="244" width="6.7" height="2" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="757.2" y="242" width="6.7" height="4" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="767.4" y="243" width="6.7" height="3" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="777.6" y="240" width="6.7" height="6" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="787.8" y="240" width="6.7" height="6" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="798.0" y="244" width="6.7" height="2" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="808.2" y="244" width="6.7" height="2" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="818.4" y="242" width="6.7" height="4" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="828.6" y="244" width="6.7" height="2" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="838.8" y="244" width="6.7" height="2" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="849.0" y="244" width="6.7" height="2" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="859.2" y="216" width="6.7" height="30" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="869.4" y="244" width="6.7" height="2" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="879.6" y="239" width="6.7" height="7" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="889.8" y="244" width="6.7" height="2" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="900.0" y="242" width="6.7" height="4" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="910.2" y="242" width="6.7" height="4" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="920.4" y="244" width="6.7" height="2" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="930.5999999999999" y="244" width="6.7" height="2" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="940.8" y="244" width="6.7" height="2" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="951.0" y="244" width="6.7" height="2" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="961.2" y="241" width="6.7" height="5" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="971.4" y="174" width="6.7" height="72" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="981.5999999999999" y="175" width="6.7" height="71" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="991.8" y="163" width="6.7" height="83" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="1002.0" y="244" width="6.7" height="2" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="1012.2" y="244" width="6.7" height="2" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="1022.4" y="239" width="6.7" height="7" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="1032.6" y="244" width="6.7" height="2" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="1042.8" y="244" width="6.7" height="2" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="1053.0" y="244" width="6.7" height="2" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="1063.2" y="243" width="6.7" height="3" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="1073.4" y="244" width="6.7" height="2" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="1083.6" y="244" width="6.7" height="2" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="1093.8" y="244" width="6.7" height="2" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="1104.0" y="239" width="6.7" height="7" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="1114.2" y="244" width="6.7" height="2" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="1124.4" y="238" width="6.7" height="8" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="1134.6" y="244" width="6.7" height="2" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="1144.8" y="242" width="6.7" height="4" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="1155.0" y="244" width="6.7" height="2" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="1165.1999999999998" y="244" width="6.7" height="2" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="1175.4" y="242" width="6.7" height="4" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="1185.6" y="244" width="6.7" height="2" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="1195.8" y="244" width="6.7" height="2" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="1206.0" y="244" width="6.7" height="2" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="1216.1999999999998" y="244" width="6.7" height="2" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="1226.4" y="173" width="6.7" height="73" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="1236.6" y="122" width="6.7" height="124" rx="2" fill="url(#bars)" stroke="none" stroke-width="1.5"/>
+<rect x="1246.8" y="99" width="6.7" height="147" rx="2" fill="#5fdfc3" stroke="none" stroke-width="1.5"/>
+<text x="645" y="285" font-family="Courier New,monospace" font-size="17" letter-spacing="0" text-anchor="start" font-weight="400" fill="#bbc5da">06:55</text>
+<text x="1255" y="285" font-family="Courier New,monospace" font-size="17" letter-spacing="0" text-anchor="end" font-weight="400" fill="#bbc5da">11:04</text>
+<text x="950" y="285" font-family="Arial,Helvetica,sans-serif" font-size="15" letter-spacing="1" text-anchor="middle" font-weight="600" fill="#bbc5da">SOURCE TIME</text>
+</svg>

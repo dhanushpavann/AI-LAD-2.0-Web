@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="626" viewBox="0 0 1320 626" role="img" aria-label="One origin serves the browser and detection API"><title>One origin serves the browser and detection API</title>
+<defs><linearGradient id="bg" x2="1" y2=".45"><stop stop-color="#0c111d"/><stop offset="1" stop-color="#171c34"/></linearGradient>
+ <linearGradient id="bars" x2="0" y2="1"><stop stop-color="#91bafb"/><stop offset="1" stop-color="#6550c0"/></linearGradient>
+ <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#b2badb" opacity=".12"/></pattern>
+ <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="3.5" orient="auto"><path d="M0 0 7 3.5 0 7" fill="none" stroke="#9ba7c5" stroke-width="1.3"/></marker></defs>
+<rect width="1320" height="626" rx="18" fill="url(#bg)"/><rect width="1320" height="626" rx="18" fill="url(#dots)"/>
+<text x="44" y="45" font-family="Arial,Helvetica,sans-serif" font-size="17" letter-spacing="2.2" text-anchor="start" font-weight="700" fill="#a4abff">AI LAD   /   ARCHITECTURE</text>
+<text x="44" y="98" font-family="Arial,Helvetica,sans-serif" font-size="39" letter-spacing="-1.2" text-anchor="start" font-weight="700" fill="#f4f5ff">From the browser to a saved investigation</text>
+<text x="1275" y="46" font-family="Courier New,monospace" font-size="18" letter-spacing="1" text-anchor="end" font-weight="500" fill="#bbc5da">FIG. 01</text>
+<rect x="40" y="204" width="335" height="226" rx="14" fill="#151d30" stroke="#35435d" stroke-width="1.5"/>
+<rect x="63" y="226" width="8" height="15" rx="2" fill="#81c1ff" stroke="none" stroke-width="1.5"/>
+<text x="82" y="240" font-family="Arial,Helvetica,sans-serif" font-size="16" letter-spacing="1.4" text-anchor="start" font-weight="700" fill="#81c1ff">BROWSER</text>
+<text x="63" y="283" font-family="Arial,Helvetica,sans-serif" font-size="28" letter-spacing="-0.45" text-anchor="start" font-weight="700" fill="#f4f5ff">React workspace</text>
+<text x="63" y="320" font-family="Arial,Helvetica,sans-serif" font-size="20" letter-spacing="0" text-anchor="start" font-weight="400" fill="#bbc5da">Upload, paste or stream</text>
+<text x="63" y="350" font-family="Arial,Helvetica,sans-serif" font-size="20" letter-spacing="0" text-anchor="start" font-weight="400" fill="#bbc5da">Parse files in a worker</text>
+<text x="63" y="380" font-family="Arial,Helvetica,sans-serif" font-size="20" letter-spacing="0" text-anchor="start" font-weight="400" fill="#bbc5da">Replay and inspect alerts</text>
+<rect x="460" y="137" width="400" height="435" rx="14" fill="#101828" stroke="#696fa6" stroke-width="1.5"/>
+<text x="490" y="179" font-family="Arial,Helvetica,sans-serif" font-size="17" letter-spacing="1.3" text-anchor="start" font-weight="700" fill="#a4abff">RAILWAY   /   ONE SERVICE</text>
+<rect x="486" y="207" width="348" height="145" rx="14" fill="#151d30" stroke="#35435d" stroke-width="1.5"/>
+<rect x="509" y="229" width="8" height="15" rx="2" fill="#a4abff" stroke="none" stroke-width="1.5"/>
+<text x="528" y="243" font-family="Arial,Helvetica,sans-serif" font-size="16" letter-spacing="1.4" text-anchor="start" font-weight="700" fill="#a4abff">HTTP API</text>
+<text x="509" y="286" font-family="Arial,Helvetica,sans-serif" font-size="28" letter-spacing="-0.45" text-anchor="start" font-weight="700" fill="#f4f5ff">FastAPI</text>
+<text x="509" y="323" font-family="Arial,Helvetica,sans-serif" font-size="20" letter-spacing="0" text-anchor="start" font-weight="400" fill="#bbc5da">Sessions, quotas and ingestion</text>
+<path d="M659 352V392" fill="none" stroke="#9ba7c5" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="486" y="395" width="348" height="148" rx="14" fill="#151d30" stroke="#35435d" stroke-width="1.5"/>
+<rect x="509" y="417" width="8" height="15" rx="2" fill="#5fdfc3" stroke="none" stroke-width="1.5"/>
+<text x="528" y="431" font-family="Arial,Helvetica,sans-serif" font-size="16" letter-spacing="1.4" text-anchor="start" font-weight="700" fill="#5fdfc3">LOCAL INFERENCE</text>
+<text x="509" y="474" font-family="Arial,Helvetica,sans-serif" font-size="28" letter-spacing="-0.45" text-anchor="start" font-weight="700" fill="#f4f5ff">Detection engine</text>
+<text x="509" y="511" font-family="Arial,Helvetica,sans-serif" font-size="20" letter-spacing="0" text-anchor="start" font-weight="400" fill="#bbc5da">Text, activity and rules</text>
+<path d="M375 285H458" fill="none" stroke="#9ba7c5" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M460 346H378" fill="none" stroke="#9ba7c5" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="417" y="268" font-family="Arial,Helvetica,sans-serif" font-size="15" letter-spacing="0" text-anchor="middle" font-weight="600" fill="#bbc5da">HTTPS</text>
+<text x="417" y="375" font-family="Arial,Helvetica,sans-serif" font-size="15" letter-spacing="0" text-anchor="middle" font-weight="600" fill="#bbc5da">JSON</text>
+<rect x="945" y="135" width="335" height="186" rx="14" fill="#151d30" stroke="#35435d" stroke-width="1.5"/>
+<rect x="968" y="157" width="8" height="15" rx="2" fill="#5fdfc3" stroke="none" stroke-width="1.5"/>
+<text x="987" y="171" font-family="Arial,Helvetica,sans-serif" font-size="16" letter-spacing="1.4" text-anchor="start" font-weight="700" fill="#5fdfc3">SUPABASE</text>
+<text x="968" y="214" font-family="Arial,Helvetica,sans-serif" font-size="28" letter-spacing="-0.45" text-anchor="start" font-weight="700" fill="#f4f5ff">PostgreSQL</text>
+<text x="968" y="251" font-family="Arial,Helvetica,sans-serif" font-size="20" letter-spacing="0" text-anchor="start" font-weight="400" fill="#bbc5da">Workspaces and events</text>
+<text x="968" y="281" font-family="Arial,Helvetica,sans-serif" font-size="20" letter-spacing="0" text-anchor="start" font-weight="400" fill="#bbc5da">Incident history and reports</text>
+<rect x="945" y="384" width="335" height="186" rx="14" fill="#151d30" stroke="#35435d" stroke-width="1.5"/>
+<rect x="968" y="406" width="8" height="15" rx="2" fill="#81c1ff" stroke="none" stroke-width="1.5"/>
+<text x="987" y="420" font-family="Arial,Helvetica,sans-serif" font-size="16" letter-spacing="1.4" text-anchor="start" font-weight="700" fill="#81c1ff">OPTIONAL</text>
+<text x="968" y="463" font-family="Arial,Helvetica,sans-serif" font-size="28" letter-spacing="-0.45" text-anchor="start" font-weight="700" fill="#f4f5ff">Cloud AI</text>
+<text x="968" y="500" font-family="Arial,Helvetica,sans-serif" font-size="20" letter-spacing="0" text-anchor="start" font-weight="400" fill="#bbc5da">Masked evidence excerpts</text>
+<text x="968" y="530" font-family="Arial,Helvetica,sans-serif" font-size="20" letter-spacing="0" text-anchor="start" font-weight="400" fill="#bbc5da">Only after confirmation</text>
+<path d="M860 249H942" fill="none" stroke="#9ba7c5" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M945 283H863" fill="none" stroke="#9ba7c5" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M860 315H901V474H942" fill="none" stroke="#9ba7c5" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="42" y="514" font-family="Arial,Helvetica,sans-serif" font-size="20" letter-spacing="0" text-anchor="start" font-weight="400" fill="#bbc5da">Polling updates the dashboard.</text>
+<text x="42" y="546" font-family="Arial,Helvetica,sans-serif" font-size="20" letter-spacing="0" text-anchor="start" font-weight="400" fill="#bbc5da">Scoring runs inside the service.</text>
+</svg>
