@@ -4,7 +4,7 @@
 
 [Open AI LAD 2.0](https://ai-lad-production.up.railway.app/) · [View the architecture](../diagrams/architecture.svg)
 
-The deployment uses a separate private application repository. This portfolio holds documentation and examples. Publishing the portfolio does not build or update the running service.
+The production deployment uses a separate private application repository. Changes to this public source selection have no effect on the running service.
 
 | Responsibility | Hosted implementation | Local option |
 | --- | --- | --- |

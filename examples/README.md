@@ -2,7 +2,7 @@
 
 # Inspect the cost of a missed event
 
-These two examples were written for the portfolio. They use the same [18 rows of aggregate counts](results.json). Neither example needs an account, a secret or a trained model.
+These examples illustrate the published evaluation. The [application source](../docs/source.md) lives under src/. They use the same [18 rows of aggregate counts](results.json). Neither example needs an account, a secret or a trained model.
 
 ## Python · Recalculate the results
 

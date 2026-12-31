@@ -2,7 +2,7 @@
 
 # Where the data goes
 
-The hosted demo processes logs on a server. For a portfolio visit, use the included samples. Raw messages can contain personal data, credentials and internal infrastructure names. Only submit data you are authorized to share with the service.
+The hosted demo processes logs on a server. For a first visit, use the included samples. Raw messages can contain personal data, credentials and internal infrastructure names. Only submit data you are authorized to share with the service.
 
 ## Workspace lifecycle
 

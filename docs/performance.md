@@ -55,7 +55,7 @@ A useful next evaluation would freeze the detector, collect independent labeled 
 
 ## Recompute the numbers
 
-Run `python3 examples/metrics.py` from the portfolio root. It reads the [aggregate confusion counts](../examples/results.json) for both subsets. The counts support metric verification. Reproducing inference would also require the private weights and source data.
+Run `python3 examples/metrics.py` from the repository root. It reads the [aggregate confusion counts](../examples/results.json) for both subsets. The counts support metric verification. Reproducing inference would also require the private weights and source data.
 
 The [model performance screen](../screenshots/performance.png) shows a different, optional local comparison that includes familiar datasets. Its percentages answer a different question from the held-out study.
 

@@ -1,10 +1,10 @@
 [![AI LAD 2.0 | Log anomaly detection and incident investigation by Dhanush Pavan](diagrams/cover.svg)](https://ai-lad-production.up.railway.app/)
 
-**[Open the live app](https://ai-lad-production.up.railway.app/)** · [Watch the walkthrough](demo/walkthrough.gif) · [Read the engineering guide](AI-LAD-Documentation.pdf) · [Explore the results](docs/performance.md)
+**[Launch AI LAD](https://ai-lad-production.up.railway.app/)** · [Explore the source](docs/source.md) · [Watch the walkthrough](demo/walkthrough.gif) · [Engineering guide](AI-LAD-Documentation.pdf) · [Benchmarks](docs/performance.md)
 
-AI LAD helps an analyst work through operating system, authentication and application logs. Pick an alert, inspect the original event, follow related activity and record what still needs investigation.
+**AI LAD 2.0** detects unusual activity in operating system, authentication and application logs. Analysts can replay an import, inspect the events behind an alert and follow related activity through an incident timeline.
 
-I built the project from a desktop prototype into a React and FastAPI application. The main engineering challenge was keeping detection consistent when the same logs arrive at different speeds.
+The [React client](src/) is available here alongside [selected Python modules](src/backend/). Build the client and run the public tests locally. Use the [hosted app](https://ai-lad-production.up.railway.app/) for live detection and the complete investigation workflow.
 
 [![AI LAD overview after replaying the OpenSSH sample. The dashboard shows event volume, flagged events and approximate source countries.](screenshots/overview.png)](docs/walkthrough.md)
 
@@ -27,7 +27,19 @@ In the recorded OpenSSH run, **2,000 events** produced **1,390 alerts** grouped 
 
 [Follow this case](docs/walkthrough.md) · [Browse all screens](screenshots/README.md)
 
-## What I built
+## Source code
+
+| Area | Start here |
+| --- | --- |
+| React workspace | [Dashboard](src/main.jsx) · [Live monitor and replay](src/Monitor.jsx) · [Charts and globe](src/Visuals.jsx) |
+| File ingestion | [Import worker](src/import.worker.js) · [CSV and stream parsing](src/data.js) · [Event validation](src/backend/api/events.py) |
+| Event context | [Timestamps](src/backend/detectors/event_time.py) · [Behavior and incident grouping](src/backend/detectors/behavior.py) |
+| Evaluation | [Performance screen](src/Performance.jsx) · [Metric calculations](src/backend/api/performance.py) · [Report formatting](src/backend/api/reports.py) |
+| Application delivery | [React build](scripts/build.mjs) · [FastAPI interface routes](src/backend/app.py) · [Tests](tests/) |
+
+[Build and test the public code](docs/source.md#build-and-test) · [Read the source guide](docs/source.md)
+
+## System design
 
 | Area | Design choice |
 | --- | --- |
@@ -55,6 +67,6 @@ Five held-out [AIT research captures](https://zenodo.org/records/5789064) suppli
 - [Inspect the React comparison component](examples/ModeComparison.jsx) and [run the examples](examples/README.md).
 - [Read the illustrated guide](AI-LAD-Documentation.pdf) for the full path from import to investigation.
 
-This public case study contains original examples, diagrams and evaluation summaries. The deployable application, model weights and training data stay in a separate private repository.
+The hosted service supplies the private scoring engine. Trained weights, training data, account services and deployment configuration are excluded from this repository.
 
-**[Dhanush Pavan](https://github.com/dhanushpavann)** · [Sources and acknowledgments](docs/sources.md) · [Usage terms](LICENSE)
+**[Dhanush Pavan](https://github.com/dhanushpavann)** · [Sources and acknowledgments](docs/sources.md) · [Code license](LICENSE-MIT) · [Usage terms](LICENSE)

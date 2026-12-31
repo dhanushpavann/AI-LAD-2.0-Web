@@ -2,7 +2,7 @@
 
 # Project material and attribution
 
-Dhanush Pavan built AI LAD 2.0. This portfolio explains the design with new diagrams, a captured application walkthrough and standalone teaching examples. Screenshots come from a local workspace populated with masked historical samples. The notes and priorities in the walkthrough illustrate an analyst's workflow.
+Dhanush Pavan built AI LAD 2.0. This repository includes original application code, architecture diagrams, a captured walkthrough and standalone teaching examples. Screenshots come from a local workspace populated with masked historical samples. The notes and priorities in the walkthrough illustrate an analyst's workflow.
 
 ## Loghub
 
