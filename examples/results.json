@@ -1,0 +1,20 @@
+[
+  {"sample": "Held-out lines", "category": "Operating system", "mode": "Advanced ML", "tp": 96, "fp": 0, "tn": 66214, "fn": 12},
+  {"sample": "Held-out lines", "category": "Operating system", "mode": "Rule-based", "tp": 95, "fp": 0, "tn": 66214, "fn": 13},
+  {"sample": "Held-out lines", "category": "Operating system", "mode": "Hybrid", "tp": 96, "fp": 0, "tn": 66214, "fn": 12},
+  {"sample": "Held-out lines", "category": "Authentication", "mode": "Advanced ML", "tp": 62, "fp": 0, "tn": 18894, "fn": 0},
+  {"sample": "Held-out lines", "category": "Authentication", "mode": "Rule-based", "tp": 62, "fp": 4, "tn": 18890, "fn": 0},
+  {"sample": "Held-out lines", "category": "Authentication", "mode": "Hybrid", "tp": 62, "fp": 4, "tn": 18890, "fn": 0},
+  {"sample": "Held-out lines", "category": "Application", "mode": "Advanced ML", "tp": 4082, "fp": 20, "tn": 15438, "fn": 3},
+  {"sample": "Held-out lines", "category": "Application", "mode": "Rule-based", "tp": 4085, "fp": 114, "tn": 15344, "fn": 0},
+  {"sample": "Held-out lines", "category": "Application", "mode": "Hybrid", "tp": 4085, "fp": 114, "tn": 15344, "fn": 0},
+  {"sample": "New patterns", "category": "Operating system", "mode": "Advanced ML", "tp": 44, "fp": 0, "tn": 220, "fn": 11},
+  {"sample": "New patterns", "category": "Operating system", "mode": "Rule-based", "tp": 43, "fp": 0, "tn": 220, "fn": 12},
+  {"sample": "New patterns", "category": "Operating system", "mode": "Hybrid", "tp": 44, "fp": 0, "tn": 220, "fn": 11},
+  {"sample": "New patterns", "category": "Authentication", "mode": "Advanced ML", "tp": 40, "fp": 0, "tn": 86, "fn": 0},
+  {"sample": "New patterns", "category": "Authentication", "mode": "Rule-based", "tp": 40, "fp": 4, "tn": 82, "fn": 0},
+  {"sample": "New patterns", "category": "Authentication", "mode": "Hybrid", "tp": 40, "fp": 4, "tn": 82, "fn": 0},
+  {"sample": "New patterns", "category": "Application", "mode": "Advanced ML", "tp": 4004, "fp": 14, "tn": 20, "fn": 3},
+  {"sample": "New patterns", "category": "Application", "mode": "Rule-based", "tp": 4007, "fp": 27, "tn": 7, "fn": 0},
+  {"sample": "New patterns", "category": "Application", "mode": "Hybrid", "tp": 4007, "fp": 27, "tn": 7, "fn": 0}
+]
