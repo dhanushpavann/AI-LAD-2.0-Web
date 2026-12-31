@@ -1,0 +1,35 @@
+# Local editor and runtime files
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+.vscode/
+.idea/
+
+# Keep raw data, credentials, databases and models out of this portfolio.
+.env
+.env.*
+*.key
+*.pem
+*.cer
+*.crt
+*.p12
+*.db*
+*.sqlite*
+*.log
+*.csv
+*.jsonl
+*.pkl
+*.pickle
+*.joblib
+*.safetensors
+*.npz
+*.onnx
+*.gguf
+*.pt
+*.zip
+*.tar.gz
+.local/
+data/
+models/
