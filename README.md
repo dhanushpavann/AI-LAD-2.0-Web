@@ -1,7 +1,7 @@
 [![AI LAD 2.0 | Log anomaly detection and incident investigation by Dhanush Pavan](diagrams/cover.svg)](https://ai-lad-production.up.railway.app/)
 
 > [!IMPORTANT]
-> **This is the public demo repository for AI LAD 2.0.** Active development continues in a private repository.
+> **This is the public demo repository for AI LAD 2.0.** Active development continues in a private repository. [See what’s included](#public-demo-vs-private-application).
 
 **[Launch AI LAD](https://ai-lad-production.up.railway.app/)** · [Explore the source](docs/source.md) · [Watch the walkthrough](demo/walkthrough.gif) · [Engineering guide](AI-LAD-Documentation.pdf) · [Benchmarks](docs/performance.md)
 
@@ -29,6 +29,22 @@ In the recorded OpenSSH run, **2,000 events** produced **1,390 alerts** grouped 
 | One source IP crossed the failed sign-in threshold. | The latest group for this account contains two related failures. |
 
 [Follow this case](docs/walkthrough.md) · [Browse all screens](screenshots/README.md)
+
+## Public demo vs. private application
+
+The public repository contains the complete React client. To run detection and investigate incidents, use the [hosted application](https://ai-lad-production.up.railway.app/).
+
+| Component | Similarity | Basis for comparison |
+| --- | ---: | --- |
+| React frontend | 10/10 | All 10 client files match the private version byte for byte. |
+| UI and visualizations | 10/10 | The dashboard, charts, threat globe and styles use the same source files. |
+| Folder structure | 8/10 | The public tree preserves 12 of the 15 original directory paths. |
+| Backend modules | 2.5/10 | Six of 24 Python modules are represented. One is complete and five contain selected functions or classes. |
+| Core ML implementation | 0/10 | The [model design](docs/machine-learning.md) is public. Inference code and trained weights remain private. |
+| Overall source size | 5.4/10 | Source files under `src/` total 54% of the private version’s size in bytes. |
+| Representation of the full project | 9/10 (estimate) | The [walkthrough](docs/walkthrough.md) and live demo cover the investigation workflow from log import to incident review. |
+
+These figures compare the two repositories at the time of publication. The final row is a qualitative assessment. Source size alone cannot tell you how much functionality runs locally.
 
 ## Source code
 
