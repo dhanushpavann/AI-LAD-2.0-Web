@@ -1,9 +1,11 @@
 [![AI LAD 2.0 | Log anomaly detection and incident investigation by Dhanush Pavan](diagrams/cover.svg)](https://ai-lad-production.up.railway.app/)
 
+[![Build and test](https://github.com/dhanushpavann/AI-LAD-2.0-Web/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/dhanushpavann/AI-LAD-2.0-Web/actions/workflows/ci.yml) [![React 19](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)](src/main.jsx) [![Python 3.11](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)](docs/source.md#build-and-test) [![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)](src/backend/app.py) [![Code license MIT](https://img.shields.io/badge/Code-MIT-7664C4)](LICENSE-MIT)
+
 > [!IMPORTANT]
 > **This is the public demo repository for AI LAD 2.0.** Active development continues in a private repository. [See what’s included](#public-demo-vs-private-application).
 
-**[Launch AI LAD](https://ai-lad-production.up.railway.app/)** · [Explore the source](docs/source.md) · [Watch the walkthrough](demo/walkthrough.gif) · [Engineering guide](AI-LAD-Documentation.pdf) · [Benchmarks](docs/performance.md)
+**[Launch AI LAD](https://ai-lad-production.up.railway.app/)** · [Explore the source](docs/source.md) · [Watch the walkthrough](demo/walkthrough.gif) · [Engineering guide](AI-LAD-Documentation.pdf) · [Benchmarks](docs/performance.md) · [Releases](https://github.com/dhanushpavann/AI-LAD-2.0-Web/releases)
 
 **AI LAD 2.0** detects unusual activity in operating system, authentication and application logs. Analysts can replay an import, inspect the events behind an alert and follow related activity through an incident timeline.
 
@@ -88,4 +90,27 @@ Five held-out [AIT research captures](https://zenodo.org/records/5789064) suppli
 
 The hosted service supplies the private scoring engine. Trained weights, training data, account services and deployment configuration are excluded from this repository.
 
-**[Dhanush Pavan](https://github.com/dhanushpavann)** · [Sources and acknowledgments](docs/sources.md) · [Code license](LICENSE-MIT) · [Usage terms](LICENSE)
+## From desktop to web
+
+The [original AI LAD](https://github.com/dhanushpavann/AI-LAD-Lightweight-Log-Anomaly-Detection-System-with-Hybrid-Detection-and-LLM---Assisted-Analysis) let an analyst monitor logs and investigate alerts on one computer. AI LAD 2.0 moves that workflow into a browser. An analyst can now replay an import, follow a burst of events into an incident and record a decision alongside the evidence.
+
+| Original AI LAD · Desktop | AI LAD 2.0 · Web |
+| :---: | :---: |
+| [![Original CustomTkinter dashboard showing the detection trend and recent alerts](screenshots/original-dashboard.png)](screenshots/original-dashboard.png) | [![React security overview showing log activity, threat origins and recent alerts](screenshots/overview.png)](screenshots/overview.png) |
+
+The [desktop screenshot](https://github.com/dhanushpavann/AI-LAD-Lightweight-Log-Anomaly-Detection-System-with-Hybrid-Detection-and-LLM---Assisted-Analysis/blob/d6eb17445fae623dbcc6ec553d69df4d3de670b7/assets/ss/DashBoard%20UI.png) shows simulated events. The web screenshot shows a masked OpenSSH replay. The counts come from different inputs.
+
+| Feature | Original AI LAD | AI LAD 2.0 |
+| --- | --- | --- |
+| Interface | Python and CustomTkinter | React client and FastAPI service |
+| Storage | Local SQLite database | PostgreSQL on the hosted service, SQLite for local use |
+| Detection | TF-IDF, Isolation Forest and heuristic rules | MiniLM, logistic regression, category-specific Extra Trees classifiers and contextual rules |
+| Monitoring | Live log feed and detection trends | Timestamp-based replay, adjustable speed and an interactive threat globe |
+| Investigation | Alert details, response rules, reports and optional AI forensics | Related alerts grouped into incidents, analyst notes and feedback |
+| Evaluation | Command-line evaluation and benchmark scripts | Interactive confusion matrix and [comparisons across three detection modes](docs/performance.md) |
+
+[Original desktop source](https://github.com/dhanushpavann/AI-LAD-Lightweight-Log-Anomaly-Detection-System-with-Hybrid-Detection-and-LLM---Assisted-Analysis) · [Web source guide](docs/source.md) · [Changelog](CHANGELOG.md)
+
+---
+
+**[Dhanush Pavan](https://github.com/dhanushpavann)** · [Sources and acknowledgments](docs/sources.md) · [Security policy](SECURITY.md) · [Code license](LICENSE-MIT) · [Usage terms](LICENSE)
